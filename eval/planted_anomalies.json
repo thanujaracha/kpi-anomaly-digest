@@ -1,0 +1,22 @@
+[
+    {
+        "date": "2026-01-15",
+        "metric": "revenue",
+        "type": "spike"
+    },
+    {
+        "date": "2026-01-28",
+        "metric": "signups",
+        "type": "drop"
+    },
+    {
+        "date": "2026-02-11",
+        "metric": "refund_rate",
+        "type": "spike"
+    },
+    {
+        "date": "2026-02-22",
+        "metric": "revenue",
+        "type": "drop"
+    }
+]
