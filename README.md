@@ -180,19 +180,20 @@ The test suite covers:
 - Empty datasets.
 - Low-magnitude outlier filtering.
 - Expected anomaly detection on an unknown dataset.
+## 📸 Dashboard Screenshots
 
-##  Dashboard Screenshots
+### Dashboard Overview
+![Overview](screenshots/overview1.png)
+![Overview](screenshots/overview2.png)
 
-Screenshots of the application will be added here.
+### Anomaly Analysis
+![Anomalies](screenshots/anomolies.png)
 
-| Dashboard Overview | Anomaly Analysis |
-|---|---|
-| Add `overview.png` | Add `anomalies.png` |
+### Business Insights
+![Business Insights](screenshots/business_insights.png)
 
-| Business Insights | AI Explanation |
-|---|---|
-| Add `business-insights.png` | Add `ai-explanation.png` |
-
+### AI Explanation
+![AI Explanation](screenshots/AI-explanation.png)
 ##  Future Improvements
 
 - Advanced anomaly detection algorithms.
